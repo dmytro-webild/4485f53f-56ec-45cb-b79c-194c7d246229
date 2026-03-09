@@ -60,7 +60,7 @@ export default function HomePage() {
       <div id="hero" data-section="hero">
         <HeroBillboardGallery
           title="Advanced Liver Cirrhosis Prediction System"
-          description="Leveraging ensemble machine learning to detect liver cirrhosis early. Our AI-powered platform combines Random Forest, XGBoost, and Gradient Boosting for 92% accuracy in predicting cirrhosis progression. Empower healthcare providers and patients with actionable insights."
+          description="Enable early detection of liver cirrhosis with our AI-powered platform delivering 92% accuracy for better patient outcomes."
           background={{ variant: "radial-gradient" }}
           tag="AI-Driven Healthcare"
           tagIcon={Zap}
