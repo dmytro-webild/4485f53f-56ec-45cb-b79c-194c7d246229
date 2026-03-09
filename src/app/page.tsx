@@ -73,19 +73,19 @@ export default function HomePage() {
           mediaItems={[
             {
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png",              imageAlt: "LiverLens Dashboard Interface"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png?_wi=1",              imageAlt: "LiverLens Dashboard Interface"},
             {
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png",              imageAlt: "Real-time Health Analytics"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png?_wi=1",              imageAlt: "Real-time Health Analytics"},
             {
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png",              imageAlt: "Medical Report Analysis"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png?_wi=1",              imageAlt: "Medical Report Analysis"},
             {
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png",              imageAlt: "AI Prediction Results"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png?_wi=1",              imageAlt: "AI Prediction Results"},
             {
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/personalized-health-recommendations-inte-1773057927237-a0b64ab0.png",              imageAlt: "Personalized Health Recommendations"},
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/personalized-health-recommendations-inte-1773057927237-a0b64ab0.png?_wi=1",              imageAlt: "Personalized Health Recommendations"},
           ]}
           mediaAnimation="blur-reveal"
         />
@@ -102,7 +102,7 @@ export default function HomePage() {
             {
               title: "AI-Powered Prediction",              description:
                 "Ensemble machine learning model combining Random Forest, XGBoost, and Gradient Boosting for accurate cirrhosis risk assessment with 92% accuracy rate and 0.95 AUC-ROC.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png",              imageAlt: "AI Prediction Engine",              buttonIcon: ArrowRight,
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png?_wi=1",              imageAlt: "AI Prediction Engine",              buttonIcon: ArrowRight,
               buttonHref: "#"},
             {
               title: "Patient Health Dashboard",              description:
@@ -112,7 +112,7 @@ export default function HomePage() {
             {
               title: "Liver Disease Risk Score",              description:
                 "Personalized risk scoring system that calculates your cirrhosis likelihood based on clinical parameters including bilirubin levels, SGPT, SGOT, alkaline phosphatase, and albumin ratios.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png",              imageAlt: "Risk Score Calculation",              buttonIcon: ArrowRight,
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png?_wi=1",              imageAlt: "Risk Score Calculation",              buttonIcon: ArrowRight,
               buttonHref: "#"},
             {
               title: "Diet Recommendation Engine",              description:
@@ -122,12 +122,12 @@ export default function HomePage() {
             {
               title: "Doctor Interface",              description:
                 "Clinical-grade interface for healthcare providers to review patient data, access predictions, generate detailed medical reports, and collaborate on treatment plans with full analytical support.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png",              imageAlt: "Doctor Portal",              buttonIcon: ArrowRight,
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png?_wi=1",              imageAlt: "Doctor Portal",              buttonIcon: ArrowRight,
               buttonHref: "#"},
             {
               title: "Medical Report Upload",              description:
                 "OCR-powered medical report analysis. Upload patient documents for automatic data extraction. Pytesseract processes images and extracts clinical values with high accuracy.",              imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png",              imageAlt: "Medical Report Upload",              buttonIcon: ArrowRight,
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png?_wi=2",              imageAlt: "Medical Report Upload",              buttonIcon: ArrowRight,
               buttonHref: "#"},
           ]}
           textboxLayout="default"
