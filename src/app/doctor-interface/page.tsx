@@ -96,19 +96,19 @@ export default function DoctorInterfacePage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png?_wi=2",
               imageAlt: "Doctor Portal",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png?_wi=3",
               imageAlt: "Patient Analytics",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png?_wi=2",
               imageAlt: "Medical Report Analysis",
             },
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png?_wi=3",
               imageAlt: "AI Prediction Results",
             },
           ]}
@@ -126,7 +126,7 @@ export default function DoctorInterfacePage() {
             {
               title: "Patient Management System",
               description: "View and manage multiple patient records with comprehensive health histories. Filter by risk level, disease stage, or date. Access full patient profiles with medical histories and previous predictions.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png?_wi=4",
               imageAlt: "Patient Management",
               buttonIcon: ArrowRight,
               buttonHref: "#",
@@ -134,7 +134,7 @@ export default function DoctorInterfacePage() {
             {
               title: "AI Prediction Analytics",
               description: "Review detailed AI predictions for each patient with confidence scores and risk assessments. Access explainable AI features showing which factors contribute most to predictions.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png?_wi=3",
               imageAlt: "AI Analytics",
               buttonIcon: ArrowRight,
               buttonHref: "#",
@@ -142,7 +142,7 @@ export default function DoctorInterfacePage() {
             {
               title: "Medical Report Generation",
               description: "Generate comprehensive medical reports with patient data, clinical findings, risk assessments, and treatment recommendations. Export as PDF for patient records.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png?_wi=3",
               imageAlt: "Report Generation",
               buttonIcon: ArrowRight,
               buttonHref: "#",
