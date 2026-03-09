@@ -67,7 +67,7 @@ export default function DoctorInterfacePage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmall"
-      background="plain"
+      background="circleGradient"
       cardStyle="outline"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -86,7 +86,7 @@ export default function DoctorInterfacePage() {
         <HeroBillboardGallery
           title="Clinical Decision Support for Healthcare Providers"
           description="Comprehensive doctor interface for reviewing patient data, accessing AI predictions, generating detailed medical reports, and collaborating on treatment plans. Built for efficiency and clinical excellence."
-          background={{ variant: "plain" }}
+          background={{ variant: "radial-gradient" }}
           tag="Clinical Portal"
           tagAnimation="slide-up"
           buttons={[
@@ -105,7 +105,6 @@ export default function DoctorInterfacePage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png",              imageAlt: "AI Prediction Results"},
           ]}
           mediaAnimation="blur-reveal"
-          useInvertedBackground={false}
         />
       </div>
 

@@ -14,7 +14,7 @@ export default function PredictPage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmall"
-      background="plain"
+      background="circleGradient"
       cardStyle="outline"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -41,7 +41,7 @@ export default function PredictPage() {
         <HeroBillboardGallery
           title="Get Your Liver Health Assessment"
           description="Upload your medical reports or enter your liver function test values to receive an instant AI-powered cirrhosis prediction. Our ensemble machine learning model processes your data securely and provides personalized insights with a detailed risk assessment report."
-          background={{ variant: "plain" }}
+          background={{ variant: "radial-gradient" }}
           tag="Instant Assessment"
           tagIcon={Zap}
           tagAnimation="slide-up"
@@ -67,7 +67,6 @@ export default function PredictPage() {
                 "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png",              imageAlt: "Risk Score Calculation"},
           ]}
           mediaAnimation="blur-reveal"
-          useInvertedBackground={false}
         />
       </div>
 

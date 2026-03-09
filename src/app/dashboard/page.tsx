@@ -67,7 +67,7 @@ export default function DashboardPage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmall"
-      background="plain"
+      background="circleGradient"
       cardStyle="outline"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -86,7 +86,7 @@ export default function DashboardPage() {
         <HeroBillboardGallery
           title="Your Personal Liver Health Dashboard"
           description="Monitor your liver health metrics in real-time. Track disease progression, view personalized insights, and access AI-powered predictions all in one intuitive interface. Your health, visualized."
-          background={{ variant: "plain" }}
+          background={{ variant: "radial-gradient" }}
           tag="Patient Portal"
           tagAnimation="slide-up"
           buttons={[
@@ -105,7 +105,6 @@ export default function DashboardPage() {
               imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png",              imageAlt: "Risk Score Calculation"},
           ]}
           mediaAnimation="blur-reveal"
-          useInvertedBackground={false}
         />
       </div>
 
