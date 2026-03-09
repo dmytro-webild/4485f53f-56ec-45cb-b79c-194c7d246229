@@ -59,7 +59,7 @@ export default function HomePage() {
         <HeroBillboardGallery
           title="Advanced Liver Cirrhosis Prediction System"
           description="Leveraging ensemble machine learning to detect liver cirrhosis early. Our AI-powered platform combines Random Forest, XGBoost, and Gradient Boosting for 92% accuracy in predicting cirrhosis progression. Empower healthcare providers and patients with actionable insights."
-          background={{ variant: "plain" }}
+          background={{ variant: "radial-gradient" }}
           tag="AI-Driven Healthcare"
           tagIcon={Zap}
           tagAnimation="slide-up"
@@ -88,7 +88,6 @@ export default function HomePage() {
                 "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/personalized-health-recommendations-inte-1773057927237-a0b64ab0.png",              imageAlt: "Personalized Health Recommendations"},
           ]}
           mediaAnimation="blur-reveal"
-          useInvertedBackground={false}
         />
       </div>
 
