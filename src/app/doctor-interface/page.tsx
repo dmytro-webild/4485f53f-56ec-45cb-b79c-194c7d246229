@@ -67,7 +67,7 @@ export default function DoctorInterfacePage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmall"
-      background="aurora"
+      background="plain"
       cardStyle="outline"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -86,7 +86,7 @@ export default function DoctorInterfacePage() {
         <HeroBillboardGallery
           title="Clinical Decision Support for Healthcare Providers"
           description="Comprehensive doctor interface for reviewing patient data, accessing AI predictions, generating detailed medical reports, and collaborating on treatment plans. Built for efficiency and clinical excellence."
-          background={{ variant: "aurora" }}
+          background={{ variant: "plain" }}
           tag="Clinical Portal"
           tagAnimation="slide-up"
           buttons={[
@@ -96,21 +96,13 @@ export default function DoctorInterfacePage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png?_wi=2",
-              imageAlt: "Doctor Portal",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/doctor-interface-portal-showing-patient--1773057929534-04cd7a76.png",              imageAlt: "Doctor Portal"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png?_wi=3",
-              imageAlt: "Patient Analytics",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png",              imageAlt: "Patient Analytics"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png?_wi=2",
-              imageAlt: "Medical Report Analysis",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png",              imageAlt: "Medical Report Analysis"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png?_wi=3",
-              imageAlt: "AI Prediction Results",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/ai-powered-prediction-results-screen-sho-1773057927225-c39384bf.png",              imageAlt: "AI Prediction Results"},
           ]}
           mediaAnimation="blur-reveal"
           useInvertedBackground={false}
@@ -124,29 +116,14 @@ export default function DoctorInterfacePage() {
           tag="Clinical Tools"
           features={[
             {
-              title: "Patient Management System",
-              description: "View and manage multiple patient records with comprehensive health histories. Filter by risk level, disease stage, or date. Access full patient profiles with medical histories and previous predictions.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png?_wi=4",
-              imageAlt: "Patient Management",
-              buttonIcon: ArrowRight,
-              buttonHref: "#",
-            },
+              title: "Patient Management System",              description: "View and manage multiple patient records with comprehensive health histories. Filter by risk level, disease stage, or date. Access full patient profiles with medical histories and previous predictions.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png",              imageAlt: "Patient Management",              buttonIcon: ArrowRight,
+              buttonHref: "#"},
             {
-              title: "AI Prediction Analytics",
-              description: "Review detailed AI predictions for each patient with confidence scores and risk assessments. Access explainable AI features showing which factors contribute most to predictions.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png?_wi=3",
-              imageAlt: "AI Analytics",
-              buttonIcon: ArrowRight,
-              buttonHref: "#",
-            },
+              title: "AI Prediction Analytics",              description: "Review detailed AI predictions for each patient with confidence scores and risk assessments. Access explainable AI features showing which factors contribute most to predictions.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png",              imageAlt: "AI Analytics",              buttonIcon: ArrowRight,
+              buttonHref: "#"},
             {
-              title: "Medical Report Generation",
-              description: "Generate comprehensive medical reports with patient data, clinical findings, risk assessments, and treatment recommendations. Export as PDF for patient records.",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png?_wi=3",
-              imageAlt: "Report Generation",
-              buttonIcon: ArrowRight,
-              buttonHref: "#",
-            },
+              title: "Medical Report Generation",              description: "Generate comprehensive medical reports with patient data, clinical findings, risk assessments, and treatment recommendations. Export as PDF for patient records.",              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/medical-report-document-with-patient-dat-1773057927878-6f66422b.png",              imageAlt: "Report Generation",              buttonIcon: ArrowRight,
+              buttonHref: "#"},
           ]}
           textboxLayout="default"
           useInvertedBackground={true}
@@ -158,10 +135,7 @@ export default function DoctorInterfacePage() {
         <TextSplitAbout
           title="Designed for Clinical Excellence"
           description={[
-            "The doctor interface provides everything healthcare providers need for efficient patient management. Streamline your cirrhosis screening workflow with AI-powered predictions and comprehensive patient analytics.",
-            "Quickly review patient lab results, medical histories, and risk assessments. Our interface prioritizes critical information, allowing you to make informed clinical decisions faster than ever before.",
-            "Generate detailed medical reports with a single click. Share findings with patients and colleagues, collaborate on treatment plans, and maintain complete documentation for compliance and patient care continuity.",
-          ]}
+            "The doctor interface provides everything healthcare providers need for efficient patient management. Streamline your cirrhosis screening workflow with AI-powered predictions and comprehensive patient analytics.",            "Quickly review patient lab results, medical histories, and risk assessments. Our interface prioritizes critical information, allowing you to make informed clinical decisions faster than ever before.",            "Generate detailed medical reports with a single click. Share findings with patients and colleagues, collaborate on treatment plans, and maintain complete documentation for compliance and patient care continuity."]}
           buttons={[{ text: "Start Using Today", href: "#" }]}
           showBorder={true}
           useInvertedBackground={false}
