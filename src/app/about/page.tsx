@@ -74,7 +74,7 @@ export default function AboutPage() {
               description:
                 "Ensemble machine learning model combining Random Forest, XGBoost, and Gradient Boosting for accurate cirrhosis risk assessment with 92% accuracy rate and 0.95 AUC-ROC.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-machine-learning-prediction-eng-1773057926885-dd3c59b6.png?_wi=4",
               imageAlt: "AI Prediction Engine",
               buttonIcon: ArrowRight,
               buttonHref: "#",
@@ -84,7 +84,7 @@ export default function AboutPage() {
               description:
                 "Real-time monitoring of liver health metrics, disease progression tracking, historical data visualization, and personalized health insights powered by your medical data.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/patient-health-dashboard-showing-real-ti-1773057930302-c2ab810f.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/patient-health-dashboard-showing-real-ti-1773057930302-c2ab810f.png?_wi=2",
               imageAlt: "Patient Dashboard",
               buttonIcon: ArrowRight,
               buttonHref: "#",
@@ -94,7 +94,7 @@ export default function AboutPage() {
               description:
                 "Personalized risk scoring system that calculates your cirrhosis likelihood based on clinical parameters including bilirubin levels, SGPT, SGOT, alkaline phosphatase, and albumin ratios.",
               imageSrc:
-                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png",
+                "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png?_wi=4",
               imageAlt: "Risk Score Calculation",
               buttonIcon: ArrowRight,
               buttonHref: "#",
