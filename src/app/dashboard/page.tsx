@@ -67,7 +67,7 @@ export default function DashboardPage() {
       borderRadius="rounded"
       contentWidth="medium"
       sizing="largeSmall"
-      background="aurora"
+      background="plain"
       cardStyle="outline"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -86,7 +86,7 @@ export default function DashboardPage() {
         <HeroBillboardGallery
           title="Your Personal Liver Health Dashboard"
           description="Monitor your liver health metrics in real-time. Track disease progression, view personalized insights, and access AI-powered predictions all in one intuitive interface. Your health, visualized."
-          background={{ variant: "aurora" }}
+          background={{ variant: "plain" }}
           tag="Patient Portal"
           tagAnimation="slide-up"
           buttons={[
@@ -96,21 +96,13 @@ export default function DashboardPage() {
           buttonAnimation="slide-up"
           mediaItems={[
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png?_wi=3",
-              imageAlt: "LiverLens Dashboard Interface",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/modern-medical-dashboard-interface-for-l-1773057928692-5d93d9a3.png",              imageAlt: "LiverLens Dashboard Interface"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png?_wi=2",
-              imageAlt: "Real-time Health Analytics",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/advanced-health-analytics-visualization--1773057929959-018bebe5.png",              imageAlt: "Real-time Health Analytics"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/personalized-health-recommendations-inte-1773057927237-a0b64ab0.png?_wi=3",
-              imageAlt: "Personalized Health Recommendations",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/personalized-health-recommendations-inte-1773057927237-a0b64ab0.png",              imageAlt: "Personalized Health Recommendations"},
             {
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png?_wi=3",
-              imageAlt: "Risk Score Calculation",
-            },
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3AhvLt5rA8GkYKEkQb2lL8llyO9/liver-disease-risk-score-calculation-dis-1773057926769-fafd9b57.png",              imageAlt: "Risk Score Calculation"},
           ]}
           mediaAnimation="blur-reveal"
           useInvertedBackground={false}
@@ -121,10 +113,7 @@ export default function DashboardPage() {
         <TextSplitAbout
           title="Dashboard Features"
           description={[
-            "Your personalized health dashboard gives you complete visibility into your liver health metrics. View real-time bilirubin levels, SGPT, SGOT, alkaline phosphatase, and albumin ratios with historical trend analysis.",
-            "Monitor your personalized liver disease risk score updated monthly based on your clinical data. Track disease progression over time with interactive visualizations and detailed analytical reports.",
-            "Access AI-generated dietary recommendations tailored to your risk level and medical history. Receive lifestyle guidance and treatment suggestions from our machine learning models trained on clinical best practices.",
-          ]}
+            "Your personalized health dashboard gives you complete visibility into your liver health metrics. View real-time bilirubin levels, SGPT, SGOT, alkaline phosphatase, and albumin ratios with historical trend analysis.",            "Monitor your personalized liver disease risk score updated monthly based on your clinical data. Track disease progression over time with interactive visualizations and detailed analytical reports.",            "Access AI-generated dietary recommendations tailored to your risk level and medical history. Receive lifestyle guidance and treatment suggestions from our machine learning models trained on clinical best practices."]}
           buttons={[{ text: "View Full Analytics", href: "#" }]}
           showBorder={true}
           useInvertedBackground={false}
@@ -138,29 +127,17 @@ export default function DashboardPage() {
           tag="Live Monitoring"
           metrics={[
             {
-              id: "bilirubin",
-              icon: TrendingUp,
-              title: "Bilirubin Level",
-              value: "0.8 mg/dL",
-            },
+              id: "bilirubin",              icon: TrendingUp,
+              title: "Bilirubin Level",              value: "0.8 mg/dL"},
             {
-              id: "sgpt",
-              icon: CheckCircle,
-              title: "SGPT",
-              value: "32 U/L",
-            },
+              id: "sgpt",              icon: CheckCircle,
+              title: "SGPT",              value: "32 U/L"},
             {
-              id: "albumin",
-              icon: Heart,
-              title: "Albumin",
-              value: "3.8 g/dL",
-            },
+              id: "albumin",              icon: Heart,
+              title: "Albumin",              value: "3.8 g/dL"},
             {
-              id: "risk-score",
-              icon: BarChart3,
-              title: "Risk Score",
-              value: "22%",
-            },
+              id: "risk-score",              icon: BarChart3,
+              title: "Risk Score",              value: "22%"},
           ]}
           animationType="slide-up"
           textboxLayout="default"
